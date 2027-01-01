@@ -4,7 +4,7 @@ A browser-based Tic-Tac-Toe game developed using HTML, CSS, and JavaScript. This
 
 ## Live Demo
 
-[Play Tic-Tac-Toe](YOUR_LIVE_DEMO_LINK)
+[Play Tic-Tac-Toe](https://devendrasinghkt.github.io/tic-tac-toe-game/)
 
 ## Preview
 
